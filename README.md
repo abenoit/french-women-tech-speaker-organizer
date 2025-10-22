@@ -196,6 +196,14 @@ Liste de femmes conférencières et organisatrices de conférences tech. Soumett
 - Thèmes - Frontend Development, Vie privée, Soft Skills / Leadership
 - Langues - Français, Anglais
 - Localisation - Nantes
+  
+#### Noëlie Roux
+
+- [Linkedin](https://www.linkedin.com/in/noelie-roux/)
+- [@noelierx.bsky.social sur BlueSky](https://bsky.app/profile/noelierx.bsky.social)
+- Thèmes - Agilité, Accessibilité, Inclusivité, Jeux vidéo, Women in tech
+- Langues - Français
+- Localisation - Paris
 
 #### Noémie M. Rivière
 
